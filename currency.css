@@ -1,0 +1,16 @@
+*{margin:0; padding:0; box-sizing:border-box;}
+body{
+  display:flex; justify-content:center; align-items:center;
+  min-height:100vh; background:#f4e4ba; font-family:sans-serif;
+}
+.container{background:#fff; padding:2rem; border-radius:1rem; width:370px;}
+.amount input, select, button{width:100%; border:none; border-radius:.75rem; outline:none;}
+.amount input{border:1px solid #ddd; height:3rem; padding-left:10px;}
+.dropdown{display:flex; justify-content:space-between; margin-top:1.5rem;}
+.select-container{
+  display:flex; align-items:center; gap:4px; border:1px solid #ddd; border-radius:.5rem; padding:6px;
+}
+.select-container img{width:2rem;}
+.swap{font-size:1.5rem; margin-top:1.2rem; cursor:pointer;}
+.msg{margin:2rem 0; font-weight:bold;}
+button{height:3rem; background:#af4d98; color:white; font-size:1.1rem; cursor:pointer;}
